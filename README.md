@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="YOUR_IMAGE_PATH" width="100%" />
+  <img src="https://github.com/shubham-dwivedi-sd/shubham-dwivedi-sd/blob/main/istockphoto-1185311064-1024x1024.jpg" width="100%" />
 </p>
 ## Hi there! I'm Shubham 👋
 ### Economics | Data Analytics | Data Science
